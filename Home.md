@@ -9,4 +9,4 @@ This site is created for first experimental purposes and may evolve in a S88 XSD
 
 List of Unit operations:
 
-* test1
+* [[Heat Exchanger]], heatExchanger, DWSIM:  https://github.com/DanWBR/dwsim/blob/windows/DWSIM.UnitOperations/UnitOperations/HeatExchanger.vb 
