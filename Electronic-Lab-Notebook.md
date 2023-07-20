@@ -40,6 +40,8 @@ Master Data |   | Reaction Schema
 
 ## Sample Information
 
+[[Sample ID]], [[Sample Description]], [[Reactant]], [[Reactant Amount]], [[Catalyst]]
+
 ## Analytical Techniques
 
 # Experimental Conditions
