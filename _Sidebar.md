@@ -1,3 +1,3 @@
 # Electronic Lab Notebook
 
-##In-Process Controls (IPC)
+## In-Process Controls (IPC)
