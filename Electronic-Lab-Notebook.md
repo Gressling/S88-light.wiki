@@ -1,4 +1,4 @@
-
+# Electronic Lab Notebook
 Supergroup | Group | Details
 -- | -- | --
 In-Process Controls (IPC) | Sample Information | Sample ID
@@ -37,7 +37,19 @@ Master Data |   | Reaction Schema
   |   | Safety Considerations
   |   | Literature References
 
-# Test
+## In-Process Controls (IPC)
+
+## Experimental Conditions
+
+## Chemical Properties
+
+## Reaction Monitoring
+
+## Preparation Sequence 
+
+## Master Data
+
+
 
 
 
