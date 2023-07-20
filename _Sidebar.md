@@ -1,7 +1,7 @@
 # [[Electronic Lab Notebook]]
 
-## [[Sample Information]]
+##  In-Process Controls (IPC)
 
-### In-Process Controls (IPC)
+### [[Sample Information]]
 [[Sample ID]]
 [[Sample Description]]
