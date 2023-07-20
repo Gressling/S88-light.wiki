@@ -38,7 +38,23 @@ Master Data |   | Reaction Schema
 
 # In-Process Controls (IPC)
 
-## Sample Information
+## Sample Information>
+
+### Sample ID
+Unique ID of the sample used.
+
+### Sample Description
+Brief description of sample used.
+
+### Reactant
+Substance inserted into a system that causes a chemical reaction.
+
+### Reactant Amount
+Amount in [UNIT] of reactant.
+
+### Catalyst
+Substance that increases the rate of a chemical reaction by lowering the activation enegy without changing the reaction, i.e., they are not consumed by the reaction and exit the reaction unchanged. 
+
 ## Analytical Techniques
 
 # Experimental Conditions
