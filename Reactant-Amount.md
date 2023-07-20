@@ -1,0 +1,1 @@
+Amount in [UNIT] of reactant. 
