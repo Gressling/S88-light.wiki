@@ -1,0 +1,1 @@
+DWSIM:  [https://github.com/DanWBR/dwsim/blob/windows/DWSIM.UnitOperations/UnitOperations/HeatExchanger.vb](https://github.com/DanWBR/dwsim/blob/windows/DWSIM.UnitOperations/UnitOperations/HeatExchanger.vb)
