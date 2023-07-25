@@ -1,1 +1,0 @@
-Substance that increases the rate of a chemical reaction by lowering the activation energy without changing the reaction, i.e., substance is not consumed by reaction and exits reaction unchanged. 
