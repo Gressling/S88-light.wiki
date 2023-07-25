@@ -3,6 +3,6 @@
 ## [[Unit Operations]]
 [[Add Once]]
 
-##  In-Process Controls (IPC)
-### Sample Information
-[[Sample ID]], [[Sample Description]], [[Reactant]], [[Reactant Amount]], [[Catalyst]]
+##  [[In-Process Controls (IPC)]]
+### [[Sample Information]]
+
