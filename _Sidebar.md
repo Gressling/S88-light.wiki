@@ -1,4 +1,4 @@
-# [[Electronic Lab Notebook]]
+# [[S88 Namespace]]
 
 ## [[Unit Operations]]
 [[Add Once]]
