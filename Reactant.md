@@ -1,1 +1,0 @@
-Substance inserted into a system that causes a chemical reaction.
