@@ -1,7 +1,7 @@
 ![Version](https://img.shields.io/badge/Version-Evaluation%20for%20v1-red?style=flat)
 
 
-![LLM%20compatibility](https://img.shields.io/badge/LLM%20generated-chatGPT%203.5+-blue?style=flat) 
+![LLM compatibility](https://img.shields.io/badge/LLM%20generated-chatGPT%203.5+-blue?style=flat) 
 
 [![Wikipedia](https://img.shields.io/badge/Wikipedia-Drying-blue?style=flat&link=https://en.wikipedia.org/wiki/Drying)](https://en.wikipedia.org/wiki/Drying)
 
