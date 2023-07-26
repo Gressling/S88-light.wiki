@@ -7,8 +7,6 @@
 
 Code: [S88/UnitOperations/Dry](https://github.com/Gressling/S88/tree/main/UnitOperations/Dry); Ontology: [S88/Processes/Heat Transfer](https://github.com/Gressling/S88/tree/main/Processes/Heat%20Transfer); [S88/Processes/Mass Transfer](https://github.com/Gressling/S88/tree/main/Processes/Mass%20Transfer)
 
-# Dry
-
 The unit operation 'dry' refers to processes or techniques that involve the removal of moisture or water from a substance. It is commonly used in various industries like food processing, pharmaceuticals, and chemical engineering. These operations aim to reduce moisture content to improve product stability, shelf life, and quality. Examples of dry unit operations include drying, evaporation, freeze-drying, and spray-drying. These processes are crucial for preserving and transforming materials while minimizing the risk of microbial growth and degradation.
 
 ## Tags
