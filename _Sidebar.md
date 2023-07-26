@@ -15,5 +15,5 @@
 ## [[Sequences]]
 
 ##  [[In-Process Controls (IPC)]]
-### [[Sample Information]]
+[[Sample Information]]
 
