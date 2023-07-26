@@ -1,4 +1,4 @@
-# [[S88 Namespace]]
+# [[S88 Namespace|Home]]
 
 ## [[Processes]]
 
