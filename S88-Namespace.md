@@ -1,5 +1,3 @@
-# S88
-
 This namespace for unit operations, batch information, and experiments is a structured framework used in industrial automation and process control. It provides a systematic approach to organizing and managing data. It follows a hierarchical structure that starts with defining the lab experiment, the entire plant, or a facility. Within this framework, unit operations are identified, representing specific manufacturing processes or steps involved in the production. The namespace also includes control or master information, encompassing all the relevant data and parameters required to execute a batch successfully. 
 
 It covers Chemistry, Formulation, and Bioprocessing.
