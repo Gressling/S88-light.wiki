@@ -1,2 +1,2 @@
-* [[AddOnce]]
+* [[Add Once]]
 * [[Dry]]
