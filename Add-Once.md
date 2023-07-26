@@ -1,8 +1,9 @@
-![Version](https://img.shields.io/badge/Version-Evaluation%20for%20v1-green?labelColor=red&style=flat)
+![Version](https://img.shields.io/badge/Version-Evaluation%20for%20v1-red?style=flat) ![LLM compatibility](https://img.shields.io/badge/LLM%20compatibility-chatGPT%203.5+-green?&logo=openai&style=flat)
 
-![LLM generated](https://img.shields.io/badge/LLM%20generated-chatGPT%203.5-green?labelColor=blue&style=flat)
+[![Wikipedia](https://img.shields.io/badge/Wikipedia----gray?style=flat)](https://en.wikipedia.org/wiki/Drying) ![IUPAC (Gold book)](https://img.shields.io/badge/IUPAC%20(Gold%20book)----gray?style=flat)
+![DWSIM](https://img.shields.io/badge/DWSIM----gray?style=flat)
 
-Code: [S88/UnitOperations/AddOnce](https://github.com/Gressling/S88/tree/main/UnitOperations/AddOnce)
+Code: [S88/UnitOperations/AddOnce](https://github.com/Gressling/S88/tree/main/UnitOperations/AddOnce); Ontology: [S88/Processes/Mass Transfer](https://github.com/Gressling/S88/tree/main/Processes/Mass%20Transfer)
 
 ## Description
 
