@@ -6,7 +6,6 @@
 * [[Add Once]]
 * [[Dry]]
 * [[Heat Exchanger]]
-## [[Sequences]]
 ## [[Recipe, Sequence, Workflow]]
 ## Events, TimeSeries, and Observations (Control)
 * [[Observation, Measurement]]
