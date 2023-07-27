@@ -4,7 +4,7 @@
 ![IUPAC (Gold book)](https://img.shields.io/badge/IUPAC%20(Gold%20book)----gray?style=flat)
 ![DWSIM](https://img.shields.io/badge/DWSIM-HeatExchanger-blue?style=flat&link=https://github.com/DanWBR/dwsim/blob/windows/DWSIM.UnitOperations/UnitOperations/HeatExchanger.vb)
 
-### Code: [S88/UnitOperations/HeatExchanger](https://github.com/Gressling/S88/tree/main/UnitOperations/HeatExchanger); 
+### Code: [S88/UnitOperations/HeatExchanger](https://github.com/Gressling/S88/tree/main/UnitOperations/HeatExchanger) 
 ---
 
 # Ontology
