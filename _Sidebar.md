@@ -17,3 +17,5 @@
 ##  [[In-Process Controls (IPC)]]
 [[Sample Information]]
 
+## [[Recipe, Sequence, Workflow]]
+
