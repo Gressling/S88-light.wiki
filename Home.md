@@ -2,7 +2,9 @@
 
 This namespace for unit operations, batch information, and experiments is a structured framework used in industrial automation and process control. It provides a systematic approach to organizing and managing data. It follows a hierarchical structure that starts with defining the lab experiment, the entire plant, or a facility. Within this framework, unit operations are identified, representing specific manufacturing processes or steps involved in the production. The namespace also includes control or master information, encompassing all the relevant data and parameters required to execute a batch successfully. 
 
-It covers Chemistry, Formulation, and Bioprocessing.
+_It is not designed to cover the full complexity of batch processing. It addresses the understanding of the processes and is designed with data science in mind._
+
+It covers Chemistry, Formulation, and Bioprocessing. It contains a sub-specification for exchanging experiments from on ELN to another. (For DoE's, and PAR's we plan another namespace)
 
 ## Taxonomy
 
