@@ -18,7 +18,7 @@ The "Add once" term in a chemical process refers to the single introduction of a
 ~~~
 <?xml version="1.0" encoding="UTF-8"?>
 <UnitOperation>
-  <UnitOperationName>AddOnce</UnitOperationName>
+  <AddOnce>
     <Parameters>
         <Reactant>Salicylic Acid</Reactant>
         <Amount>10 grams</Amount>
@@ -33,6 +33,7 @@ The "Add once" term in a chemical process refers to the single introduction of a
         <ReactionEnvironment>Inert atmosphere (nitrogen gas)</ReactionEnvironment>
         <Equipment>Round-bottom flask, condenser, heating mantle</Equipment>
     </Parameters>
+  </AddOnce>
 </UnitOperation>
 ~~~
 
