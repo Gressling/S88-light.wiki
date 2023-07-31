@@ -6,6 +6,6 @@ Oxidation-reduction reactions, also known as redox reactions, always occur as pa
 
 An example of an oxidation reaction is the combustion of carbon (C) in the presence of oxygen (O2) to produce carbon dioxide (CO2):
 
-`C + O2 → CO2`
+$$C + O_2 → CO_2$$
 
 In this reaction, carbon (C) undergoes oxidation as it loses electrons and gains oxygen to form carbon dioxide (CO2).
