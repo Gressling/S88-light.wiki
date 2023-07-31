@@ -1,0 +1,3 @@
+# Description
+
+Crystallization is a unit operation in chemistry that involves the formation of solid crystals from a liquid or a gas phase. It is a widely used technique for purifying substances or producing solid materials with a specific crystal structure and purity. Crystallization is commonly used in various industries, including pharmaceuticals, chemicals, and food processing, as well as in research and laboratory settings.
