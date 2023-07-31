@@ -1,0 +1,3 @@
+# Description
+
+Ion exchange is a unit operation in chemistry that involves the exchange of ions between a solid material, known as the ion exchange resin, and a liquid solution. This process is used to selectively remove or exchange certain ions from the solution while replacing them with other ions present in the resin. Ion exchange is a crucial technique in various industries, including water treatment, pharmaceuticals, nuclear power, and chemical processing.
