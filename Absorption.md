@@ -1,0 +1,3 @@
+# Description
+
+Absorption is a unit operation in chemistry that involves the transfer of one or more substances from a gaseous phase to a liquid or solid phase. This process is commonly used to capture gases, vapors, or solutes from a gas stream and absorb them into a liquid or solid medium. Absorption is a critical operation in various industrial processes, such as gas purification, air pollution control, and separation of components in solution.
