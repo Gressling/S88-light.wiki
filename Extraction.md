@@ -1,0 +1,3 @@
+# Description
+
+Extraction is a unit operation in chemistry that involves the separation of a target substance or component from a mixture using a solvent. The extraction process exploits the differences in solubility or affinity of the components to transfer the target substance from one phase (usually a liquid) into another phase, which is the solvent. This unit operation is widely used in various industries, research laboratories, and everyday applications.
