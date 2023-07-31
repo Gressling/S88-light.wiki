@@ -8,6 +8,7 @@ API:
 * [[Add Once]]
 * [[Dry]]
 * [[Heat Exchanger]]
+* [[Mixing]]
 
 Formulation:
 * [[RollerCompactor]]
