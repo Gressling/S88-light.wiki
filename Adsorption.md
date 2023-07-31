@@ -1,0 +1,3 @@
+# Description
+
+Adsorption is a unit operation in chemistry that involves the adhesion or attachment of atoms, ions, or molecules from a fluid (gas or liquid) onto the surface of a solid material. The substance being adsorbed is referred to as the "adsorbate," and the solid material on which adsorption occurs is known as the "adsorbent." Unlike absorption, where the substance is taken up into the bulk of the material, adsorption takes place only on the surface of the adsorbent.
