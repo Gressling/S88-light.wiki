@@ -1,3 +1,5 @@
+# Description
+
 Distillation is a unit operation in chemistry that involves the separation of components in a liquid mixture based on their differences in boiling points. It is one of the most widely used and fundamental techniques for separating and purifying liquids in various industries, including chemical processing, petrochemicals, pharmaceuticals, and the production of alcoholic beverages.
 
 By continuously repeating the distillation process or using a fractional distillation setup, it is possible to achieve a higher degree of separation between the components in the mixture.
