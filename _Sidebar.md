@@ -24,6 +24,7 @@ API:
 * [[Oxidation]]
 * [[Polymerization]]
 * [[Reduction]]
+* [[Stirring]]
 
 Formulation:
 * [[RollerCompactor]]
