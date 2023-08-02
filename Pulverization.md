@@ -1,0 +1,3 @@
+# Description
+
+Pulverization is a unit operation in chemistry that involves the process of reducing solid materials into fine particles or powders. The purpose of pulverization is to increase the surface area of the solid material, making it easier to handle, mix with other substances, and react in various chemical and industrial processes. Pulverization is commonly used in industries such as pharmaceuticals, chemicals, food processing, and materials manufacturing.
