@@ -1,0 +1,3 @@
+# Description
+
+In chemistry, the term "reaction" refers to a chemical change that occurs when substances (reactants) interact with each other to form new substances (products). Chemical reactions involve the breaking and forming of chemical bonds between atoms, leading to the transformation of reactants into products. These reactions are governed by the principles of chemical kinetics and thermodynamics.
