@@ -23,6 +23,7 @@ API:
 * [[Neutralization]]
 * [[Oxidation]]
 * [[Polymerization]]
+* [[Reaction]]
 * [[Reduction]]
 * [[Stirring]]
 
