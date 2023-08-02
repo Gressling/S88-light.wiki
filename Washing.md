@@ -1,3 +1,5 @@
 # Description
 
 In chemistry, "washing" is a unit operation that involves the removal of impurities, unwanted substances, or residual chemicals from a solid material or liquid. The process of washing is commonly used to purify, separate, or cleanse substances, ensuring the removal of any undesirable components and leaving behind the desired product in a more refined form. Washing is a vital step in various chemical and industrial processes, as well as in everyday applications.
+
+The effectiveness of washing depends on factors such as the choice of wash liquid, the washing method, the contact time between the material and the wash liquid, and the temperature. Properly designed washing procedures are essential to achieve the desired level of purity and cleanliness in various chemical and industrial processes.
