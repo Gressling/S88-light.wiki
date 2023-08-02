@@ -16,6 +16,7 @@ API:
 * [[Extraction]]
 * [[Fermentation]]
 * [[Filtration]]
+* [[Formulation]]
 * [[Heat Exchanger]]
 * [[Ion Exchange]]
 * [[Membrane Separation]]
@@ -23,9 +24,11 @@ API:
 * [[Neutralization]]
 * [[Oxidation]]
 * [[Polymerization]]
+* [[Pulverization]]
 * [[Reaction]]
 * [[Reduction]]
 * [[Stirring]]
+* [[Washing]]
 
 Formulation:
 * [[RollerCompactor]]
