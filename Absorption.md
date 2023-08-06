@@ -1,9 +1,9 @@
-![LLM compatibility](https://img.shields.io/badge/LLM%20compatibility-chatGPT%203.5+-green?&logo=openai&style=flat)
-[![Wikipedia](https://img.shields.io/badge/Absorption-blue?style=flat&logo=wikipedia)](https://en.wikipedia.org/wiki/Absorption_(chemistry))
-![IUPAC (Gold book)](https://img.shields.io/badge/IUPAC%20(Gold%20book)----gray?style=flat)
-![DWSIM](https://img.shields.io/badge/DWSIM----gray?style=flat)
+![LLM compatibility](https://img.shields.io/badge/LLM%20compatibility-chatGPT%203.5+-green?logo=openai&style=flat)
 
-### Code: [S88/UnitOperations/AddOnce](https://github.com/Gressling/S88/tree/main/UnitOperations/Absorption)
+![Wikipedia](https://img.shields.io/badge/Wikipedia-Absorption-blue?style=flat&logo=wikipedia&link=https://en.wikipedia.org/wiki/Absorption_(chemistry)) ![IUPAC (Gold book)](https://img.shields.io/badge/IUPAC%20(Gold%20book)----gray?style=flat) 
+![DWSIM](https://img.shields.io/badge/DWSIM-Absorption-blue?style=flat&link=https://github.com/DanWBR/dwsim/blob/834ff8b302e131b3155956354585f03ce7737e9a/DWSIM.UnitOperations/UnitOperations/DummyUO.vb)
+
+### Code: [S88/UnitOperations/Absorption](https://github.com/Gressling/S88/tree/main/UnitOperations/Absorption)
 ---
 ## Description
 
