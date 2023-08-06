@@ -1,7 +1,5 @@
-![Version](https://img.shields.io/badge/Version-Evaluation%20for%20v1-red?style=flat) 
 ![LLM compatibility](https://img.shields.io/badge/LLM%20compatibility-chatGPT%203.5+-green?&logo=openai&style=flat)
-
-[![Wikipedia](https://img.shields.io/badge/Wikipedia----gray?style=flat&logo=wikipedia)](https://en.wikipedia.org/wiki/Drying) 
+![Wikipedia](https://img.shields.io/badge/Wikipedia----gray?style=flat&logo=wikipedia)
 ![IUPAC (Gold book)](https://img.shields.io/badge/IUPAC%20(Gold%20book)----gray?style=flat)
 ![DWSIM](https://img.shields.io/badge/DWSIM----gray?style=flat)
 
@@ -9,9 +7,9 @@
 ---
 ## Description
 
-In a chemical reaction, the addition of substances to a reactor is a crucial step in initiating and controlling the reaction process. The accurate and precise addition of the substance ensures the desired chemical transformation and product formation. This text will discuss the general procedure for adding a substance at once. 
+In a chemical reaction, adding substances to a reactor is crucial in initiating and controlling the reaction process. The accurate and precise substance addition ensures the desired chemical transformation and product formation. This text will discuss the general procedure for adding a substance at once. 
 
-The "Add once" term in a chemical process refers to the single introduction of a reactant into a reaction mixture at the beginning of the process. This is a common practice in processes where the reaction between the involved compounds occurs rapidly and to completion. The reactant added in such a manner interacts with the other reactants present, leading to the formation of the desired products. However, it's crucial that the reactant concentrations and reaction conditions are carefully controlled to avoid undesirable side reactions or incomplete reactions. "Add once" differs from other methods like continuous or slow addition, where reactants are introduced into the reaction mixture over time to control reaction rate or deal with reactive intermediates.
+The "Add once" term in a chemical process refers to the single introduction of a reactant into a reaction mixture at the beginning. This is a common practice in processes where the reaction between the compounds occurs rapidly and to completion. The reactant added in such a manner interacts with the other reactants present, leading to the formation of the desired products. However, it's crucial that the reactant concentrations and reaction conditions are carefully controlled to avoid undesirable side reactions or incomplete reactions. "Add once" differs from other methods like continuous or slow addition, where reactants are introduced into the reaction mixture over time to control the reaction rate or deal with reactive intermediates.
 
 ## Example
 
