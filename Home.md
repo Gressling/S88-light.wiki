@@ -1,6 +1,12 @@
 # S88
 
-This namespace for unit operations, batch information, and experiments is a structured framework used in industrial automation and process control. It provides a systematic approach to organizing and managing data. It follows a hierarchical structure that starts with defining the lab experiment, the entire plant, or a facility. Within this framework, unit operations are identified, representing specific manufacturing processes or steps involved in the production. The namespace also includes control or master information, encompassing all the relevant data and parameters required to execute a batch successfully. 
+![GitHub commits since latest release (by SemVer including pre-releases)](https://img.shields.io/github/commits-since/Gressling/S88/v2-beta)
+![GitHub contributors](https://img.shields.io/github/contributors/Gressling/S88)
+![GitHub issues](https://img.shields.io/github/issues/Gressling/S88)
+
+This namespace (https://s88.codes) - inspired by the Siemens S88 definition (thank you for that!) - Consolidates many flavors of the common XML-based S88 standard.
+
+It contains unit operations, batch information, and experiments and is a structured framework used in industrial automation and process control. It provides a systematic approach to organizing and managing data. It follows a hierarchical structure that starts with defining the lab experiment, the entire plant, or a facility. Within this framework, unit operations are identified, representing specific manufacturing processes or steps involved in the production. The namespace also includes control or master information, encompassing all the relevant data and parameters required to execute a batch successfully. 
 
 _It is not designed to cover the full complexity of batch processing. It addresses the understanding of the processes and is designed with data science in mind._
 
