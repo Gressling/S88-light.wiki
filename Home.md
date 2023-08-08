@@ -26,3 +26,7 @@ One of the primary benefits is it's emphasis on modularization and reusability. 
 
 Overall, a namespace plays a crucial role in data science to foster data-driven decisions.
 
+## Why XML?
+
+XML namespaces are a way of avoiding element name conflicts. JSON __can__ be validated but is not designed for that. Also style tranformations (XSLT) and query like XPath is for XML designed.
+
