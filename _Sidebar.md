@@ -30,6 +30,10 @@ API:
 * [[Stirring]]
 * [[Washing]]
 
+Analytics:
+* [[pH]]
+* [[PAT - Spectra]]
+
 Formulation:
 * [[RollerCompactor]]
 ## [[Recipe, Sequence, Workflow]]
