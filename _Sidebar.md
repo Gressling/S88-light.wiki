@@ -31,8 +31,9 @@ API:
 * [[Washing]]
 
 Analytics:
-* [[pH]]
-* [[PAT - Spectra]]
+* [[ValueRecorder]]
+* [[SingleSpectrum]]
+* [[PAT]]
 
 Formulation:
 * [[RollerCompactor]]
