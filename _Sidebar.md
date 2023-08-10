@@ -1,8 +1,8 @@
 # [[S88 Namespace|Home]]
-## [[Processes]]
-This chapter is for ontology and contains only concepts.
+## [[Ontology]]
 * [[Heat transfer]]
 * [[Mass transfer]]
+
 ## [[Unit Operations]]
 API:
 * [[Absorption]]
