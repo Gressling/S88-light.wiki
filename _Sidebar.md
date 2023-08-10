@@ -31,18 +31,28 @@ API:
 * [[Washing]]
 
 Analytics:
-* [[ValueRecorder]]
-* [[SingleSpectrum]]
 * [[PAT]]
+
+## Operations
+
+* [[EmptyOperation]]
+* [[GenericActor]]
+* [[GenericSensor]]
+* [[ManualInput]]
+* [[EventRecorder]]
+* [[SingleSpectrum]]
 
 Formulation:
 * [[RollerCompactor]]
 * [[tmp]]
 
 ## [[Recipe, Sequence, Workflow]]
+
 ## Events, TimeSeries, and Observations (Control)
-* [[Observation, Measurement]]
-### Observation Collections
+* [[Event]]
+
+Event Collections
+
 * [[In-Process Controls (IPC)]]
 * [[Eventframes]]
 * [[TimeSeries]]
