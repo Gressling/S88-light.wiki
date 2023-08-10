@@ -3,7 +3,7 @@
 * [[Heat transfer]]
 * [[Mass transfer]]
 * [[Operation]]
-* [[Event]]
+* [[Event|https://github.com/Gressling/S88-NG/blob/main/events/README.md]]
 
 ## [[Unit Operation|Unit Operations]]
 API:
@@ -38,6 +38,8 @@ Analytics:
 
 Formulation:
 * [[RollerCompactor]]
+* [[Coating]]
+* [[Fluid Bed Granulator]]
 * [[tmp]]
 
 ## [[Operation]]
