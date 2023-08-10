@@ -1,9 +1,10 @@
 # [[S88 Namespace|Home]]
-## [[Ontology]]
+## [[Ontology]] (Concepts)
 * [[Heat transfer]]
 * [[Mass transfer]]
 * [[Operation]]
 * [[Event|https://github.com/Gressling/S88-NG/blob/main/events/README.md]]
+* [[Reaction]]
 
 ## [[Unit Operation|Unit Operations]]
 API:
@@ -62,4 +63,9 @@ Event Collections
 
 * [[Eventframes]]
 * [[TimeSeries]]
+
+## Use cases
+
+* Inter-[[ELN Exchange]] file format
+* [[Tranformations|https://github.com/Gressling/S88-NG/tree/main/transformations/v0.2]] to oher S88 equivalent namespaces
 
