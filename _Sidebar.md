@@ -32,6 +32,11 @@ API:
 
 Analytics:
 * [[PAT]]
+* [[OnceInProcessControl (IPC)]]
+
+Formulation:
+* [[RollerCompactor]]
+* [[tmp]]
 
 ## Operations
 
@@ -42,10 +47,6 @@ Analytics:
 * [[EventRecorder]]
 * [[SingleSpectrum]]
 
-Formulation:
-* [[RollerCompactor]]
-* [[tmp]]
-
 ## [[Recipe, Sequence, Workflow]]
 
 ## Events, TimeSeries, and Observations (Control)
@@ -53,7 +54,6 @@ Formulation:
 
 Event Collections
 
-* [[In-Process Controls (IPC)]]
 * [[Eventframes]]
 * [[TimeSeries]]
 
