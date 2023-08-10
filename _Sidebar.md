@@ -53,6 +53,8 @@ Formulation:
 
 ## [[Recipe, Sequence, Workflow]]
 
+* [[Sequence|Recipe, Sequence, Workflow]]
+
 ## [[Events, TimeSeries, and Observations|Event]]
 * [[Event]]
 
