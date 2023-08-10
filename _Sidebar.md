@@ -2,8 +2,10 @@
 ## [[Ontology]]
 * [[Heat transfer]]
 * [[Mass transfer]]
+* [[Operation]]
+* [[Event]]
 
-## [[Unit Operations]]
+## [[Unit Operation|Unit Operations]]
 API:
 * [[Absorption]]
 * [[Add Once]]
@@ -38,7 +40,7 @@ Formulation:
 * [[RollerCompactor]]
 * [[tmp]]
 
-## Operations
+## [[Operation]]
 
 * [[EmptyOperation]]
 * [[GenericActor]]
@@ -49,7 +51,7 @@ Formulation:
 
 ## [[Recipe, Sequence, Workflow]]
 
-## Events, TimeSeries, and Observations (Control)
+## [[Events, TimeSeries, and Observations|Event]]
 * [[Event]]
 
 Event Collections
