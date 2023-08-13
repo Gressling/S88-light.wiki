@@ -68,4 +68,4 @@ Event Collections
 
 * Inter-[[ELN Exchange]] file format
 * [[Tranformations|https://github.com/Gressling/S88-NG/tree/main/transformations/v0.2]] to oher S88 equivalent namespaces
-
+* [[Cost-of-goods]]
