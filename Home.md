@@ -4,7 +4,7 @@
 ![GitHub contributors](https://img.shields.io/github/contributors/Gressling/S88)
 ![GitHub issues](https://img.shields.io/github/issues/Gressling/S88)
 
-This namespace (https://s88.codes) - inspired by the Siemens S88 definition (thank you for that!) - Consolidates many flavors of the common XML-based S88 standard. This namespace is designed for lab and semi-batch environments, called the **Next Generation (NG)**.
+This namespace (https://s88.codes) - inspired by the Siemens S88 definition (thank you for that!) - consolidates many flavors of XML-based batch standards (see examples in the transformation folder). It is designed to focus on lab and semi-batch environments and is called **S88-Next Generation (NG)**.
 
 It contains unit operations, batch information, and experiments and is a structured framework used in industrial automation and process control. It provides a systematic approach to organizing and managing data. It follows a hierarchical structure that starts with defining the lab experiment, the entire plant, or a facility. Within this framework, unit operations are identified, representing specific manufacturing processes or steps involved in the production. The namespace also includes control or master information, encompassing all the relevant data and parameters required to execute a batch successfully. 
 
@@ -14,11 +14,11 @@ It covers Chemistry, Formulation, and Bioprocessing. It contains a sub-specifica
 
 ## Taxonomy
 
-Information instantiated with this namespace includes details about the recipe, setpoints, and various process parameters necessary for the batch process. Furthermore, it accommodates experiments, which are specialized batches used for testing, optimizing, or researching process parameters and overall performance.
+Information instantiated with this namespace includes details about the recipe, setpoints, and various process parameters necessary for the batch process. Furthermore, it accommodates experiments, which are specialized batches for testing, optimizing, or researching process parameters and overall performance.
 
 ## Benefits
 
-One of the primary benefits is it's emphasis on modularization and reusability. Organizing processes and operations in a structured manner makes it easier to configure, modify, and manage batch processes efficiently.
+One of the primary benefits is its emphasis on modularization and reusability. Organizing processes and operations in a structured manner makes it easier to configure, modify, and manage batch processes efficiently.
 
 * Adherence to this standardized framework streamlines batch process management, reducing engineering time and improving process flexibility. 
 * It also facilitates seamless integration with different equipment and control systems, enabling smoother operations in complex manufacturing environments. 
