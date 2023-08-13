@@ -4,7 +4,7 @@
 ![GitHub contributors](https://img.shields.io/github/contributors/Gressling/S88)
 ![GitHub issues](https://img.shields.io/github/issues/Gressling/S88)
 
-This namespace (https://s88.codes) - inspired by the Siemens S88 definition (thank you for that!) - Consolidates many flavors of the common XML-based S88 standard.
+This namespace (https://s88.codes) - inspired by the Siemens S88 definition (thank you for that!) - Consolidates many flavors of the common XML-based S88 standard. This namespace is designed for lab and semi-batch environments, called the **Next Generation (NG)**.
 
 It contains unit operations, batch information, and experiments and is a structured framework used in industrial automation and process control. It provides a systematic approach to organizing and managing data. It follows a hierarchical structure that starts with defining the lab experiment, the entire plant, or a facility. Within this framework, unit operations are identified, representing specific manufacturing processes or steps involved in the production. The namespace also includes control or master information, encompassing all the relevant data and parameters required to execute a batch successfully. 
 
