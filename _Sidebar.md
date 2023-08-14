@@ -9,8 +9,6 @@
 ## [[Unit Operation|Unit Operations]]
 API:
 * [[Absorption]]
-* [[Add Once]]
-* [[Adsorption]]
 * [[Centrifugation]]
 * [[Crystallization]]
 * [[Destillation]]
@@ -24,13 +22,22 @@ API:
 * [[Ion Exchange]]
 * [[Membrane Separation]]
 * [[Mixing]]
-* [[Neutralization]]
-* [[Oxidation]]
-* [[Polymerization]]
 * [[Pulverization]]
+* [[Stirring]]
+
 * [[Reaction]]
 * [[Reduction]]
-* [[Stirring]]
+* [[Oxidation]]
+* [[Polymerization]]
+* [[Neutralization]]
+
+Manual steps:
+* [[Cleaning]]
+* [[Setup]]
+* [[Disposing]]
+* [[Add Once]]
+* [[Weighing]]
+* [[Solvent]]
 * [[Washing]]
 
 Analytics:
