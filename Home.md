@@ -1,8 +1,9 @@
 # S88-NG
 
-![GitHub commits since latest release (by SemVer including pre-releases)](https://img.shields.io/github/commits-since/Gressling/S88/v2-beta)
+![GitHub commits since latest release (by SemVer including pre-releases)](https://img.shields.io/github/commits-since/Gressling/S88/3-alpha)
 ![GitHub contributors](https://img.shields.io/github/contributors/Gressling/S88)
 ![GitHub issues](https://img.shields.io/github/issues/Gressling/S88)
+[![DOI](https://zenodo.org/badge/664350527.svg)](https://zenodo.org/badge/latestdoi/664350527)
 
 This **namespace dictionary** (https://s88.codes) is inspired by the original Siemens S88 definition. The vocabulary consolidates many flavors of today's XML-based batch standards (see examples in the transformation folder). It is designed to focus on labs, experiments, and semi-batch environments. As a reference for the original, we call it **S88-Next Generation (NG)**.
 
