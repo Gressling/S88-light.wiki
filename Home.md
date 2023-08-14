@@ -9,9 +9,12 @@ This **namespace dictionary** (https://s88.codes) is inspired by the original Si
 
 It contains unit operations, batch information, and experiments and is a structured framework used in industrial automation and process control. We follow a hierarchical structure that starts with defining the lab experiment, the entire plant, or a facility. Within this framework, unit operations are identified, representing specific manufacturing processes or steps involved in the production. The namespace also includes control or master information, encompassing all the relevant data and parameters required to execute a batch successfully. 
 
-_It is not designed to cover the full complexity of batch processing. It addresses the understanding of the processes and is designed with data science in mind._
+## Design principles
 
-It covers Chemistry, Formulation, and Bioprocessing. It contains a sub-specification for exchanging experiments from on ELN to another. (For DoE's, and PAR's is a different namespace)
+* Easy to read, de-normalized, i.e. _linear_ (no collections like `<reaction>` or `<hardware>` in other XML namespaces)
+* _Not designed to cover the full complexity of batch processing. It addresses the understanding of the processes and is designed with data science in mind._
+* Covers Chemistry, Formulation, manual work steps, and Bioprocessing 
+* (Not for DoE's, and PAR's, that is a different namespace)
 
 ## Taxonomy
 
