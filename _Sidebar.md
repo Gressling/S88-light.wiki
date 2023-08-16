@@ -36,9 +36,9 @@
 * [[Fluid Bed Granulator]]
 * [[tmp]]
 
-# Space entities
+# Building blocks
 
-## [1] [[Operation]]
+## [1] Operation
 
 * [[EmptyOperation]]
 * [[GenericActor]]
@@ -47,11 +47,11 @@
 * [[EventRecorder]]
 * [[SingleSpectrum]]
 
-## [2] [[Recipe, Sequence, Workflow]]
+## [2] Workflow and Recipe
 
 * [[Sequence|Recipe, Sequence, Workflow]]
 
-## [3] [[Events, TimeSeries, and Observations|Event]]
+## [3] Events, TimeSeries, and Observations
 * [[Event]]
 
 Event Collections
