@@ -5,48 +5,38 @@
 ![GitHub issues](https://img.shields.io/github/issues/Gressling/S88)
 [![DOI](https://zenodo.org/badge/664350527.svg)](https://zenodo.org/badge/latestdoi/664350527)
 
-This **namespace dictionary** (https://s88.codes) is inspired by the original Siemens S88 definition. The vocabulary consolidates many flavors of today's XML-based batch standards (see examples in the transformation folder). It is designed to focus on labs, experiments, and semi-batch environments. As a reference for the original, we call it **S88-Next Generation (NG)**.
+This **namespace dictionary** (https://s88.codes) is inspired by the original Siemens S88 definition. The vocabulary further develops many flavors of today's XML-based batch standards (see examples in the transformation folder). It is designed to focus on labs, experiments, semi-batch environments, and data science usability. As a reference for the original, we call it **S88-Next Generation (NG)**.
 
-It contains unit operations, batch information, and experiments and is a structured framework like the original S88 used in industrial automation and process control. We also follow a hierarchical XML structure. Within this taxonomy, unit operations are identified, representing specific manufacturing processes. 
+It contains unit operations, recorded events, and added amounts like the structured framework from the original S88 used in industrial automation and process control. We also follow the hierarchical XML structure but simplify it to make possible _non-shop-floor, lab-scale_ implementations from different vendors. 
 
 ### Master (Recipe) and Control (Time series) perspectives
 
-The namespace includes both information, first encompassing all the relevant data and parameters required to execute a batch successfully and second the collection of _post-experiment data_ like time series. 
+The namespace includes both information, first encompassing all the relevant data and parameters required to execute a batch successfully and second the collection of _post-experiment data_ like time series. A dictionary plays a crucial role in data-driven decisions.
 
 ## Design principles
 
 It is:
 
 * Easy to read, de-normalized, i.e. _linear_ 
-* Lab worker perspective
-* Data science perspective
-* many Jupyter notebooks as examples
+* Lab worker authoring perspective
+* Data science on the results
+* Many Jupyter notebooks as examples
 * Definitions are vendor agnostic
 * Small to medium scale
-* Covers Chemistry, Formulation, manual work steps, and Bioprocessing
+* Covers Chemistry, Formulation, Manual work steps, and Bioprocessing
 
 It is not:
 
 * No reactor management system or console
 * Avoids collections (like `<reaction>`, `<queue>` or `<hardware>` in other namespaces)
-* No compiler or GUI needed 
-* not IT program or system perspective
-* (Not for DoE's, and PAR's, that is a different namespace)
+* No compiler or GUI is needed 
+* Not IT program or system perspective
+* Not for DoEs and PARs (that is a different namespace)
 *  _Not designed to cover the full complexity of batch processing. It addresses the understanding of the processes and is designed with data science in mind._
 
 ## Taxonomy
 
-Information instantiated with this namespace includes details about the recipe, setpoints, and various process parameters necessary for the batch process. Furthermore, it accommodates experiments, which are specialized batches for testing, optimizing, or researching process parameters and overall performance.
-
-## Benefits
-
-One of the primary benefits is its emphasis on modularization and reusability. Organizing processes and operations in a structured manner makes it easier to configure, modify, and manage batch processes efficiently.
-
-* Adherence to this standardized framework streamlines batch process management, reducing engineering time and improving process flexibility. 
-* It also facilitates seamless integration with different equipment and control systems, enabling smoother operations in complex manufacturing environments. 
-* Additionally, the namespace ensures a clear separation between procedural control (defined in recipes) and equipment control, simplifying system upgrades and modifications. 
-
-Overall, a namespace plays a crucial role in data science to foster data-driven decisions.
+Information instantiated with this namespace includes details about the recipe, setpoints, and various operational process parameters necessary for the batch process. Furthermore, after running and post-processing, it collects the recorded outcome for testing, optimizing, or researching process parameters and overall performance.
 
 ## Workflow
 From the plan of a process to the real process recording:
