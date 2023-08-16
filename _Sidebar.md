@@ -25,13 +25,6 @@ API:
 * [[Pulverization]]
 * [[Stirring]]
 
-// may be deprecated:
-* [[Reaction]]
-* [[Reduction]]
-* [[Oxidation]]
-* [[Polymerization]]
-* [[Neutralization]]
-
 Manual steps:
 * [[Cleaning]]
 * [[Setup]]
