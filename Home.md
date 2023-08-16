@@ -42,7 +42,7 @@ It is not:
 * Not for DoEs and PARs (that is a different namespace)
 *  _Not designed to cover the full complexity of batch processing. It addresses the understanding of the processes and is designed with data science in mind._
 
-You always need an IT System to generate or run the S88-NG.
+You always need an IT System to generate or run the S88-NG, for example, openReactor.
 
 ## Taxonomy
 
