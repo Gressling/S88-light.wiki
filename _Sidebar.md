@@ -1,5 +1,5 @@
-## [[Unit Operation|Unit Operations]]
-API:
+# [[Unit Operation|Unit Operations]]
+## API:
 * [[Absorption]]
 * [[Centrifugation]]
 * [[Crystallization]]
@@ -17,7 +17,7 @@ API:
 * [[Pulverization]]
 * [[Stirring]]
 
-Manual steps:
+## Manual steps:
 * [[Cleaning]]
 * [[Setup]]
 * [[Disposing]]
@@ -26,15 +26,17 @@ Manual steps:
 * [[Solvent]]
 * [[Washing]]
 
-Analytics:
+## Analytics:
 * [[PAT]]
 * [[OnceInProcessControl (IPC)]]
 
-Formulation:
+## Formulation:
 * [[RollerCompactor]]
 * [[Coating]]
 * [[Fluid Bed Granulator]]
 * [[tmp]]
+
+# Space entities
 
 ## [1] [[Operation]]
 
@@ -60,10 +62,11 @@ Event Collections
 ## [4] Declaration of Hardware
 * [[Device]] (optional, of not declared is the current device)
 
-## [5] Declaration of Ingridients
-* [[material]] 
+## [5] Declaration of Ingredients
+* [[Material]] 
 
-## Use cases
+# Use cases
+## Examples
 
 * Inter-[[ELN Exchange]] file format
 * [[Tranformations|https://github.com/Gressling/S88-NG/tree/main/use-cases/namespace-tranformations]] to oher S88 equivalent namespaces
