@@ -72,6 +72,9 @@ Event Collections
 * [[Eventframes]]
 * [[TimeSeries]]
 
+## Declaration of Hardware
+* [[Device]] (optional, of not declared is current device)
+
 ## Use cases
 
 * Inter-[[ELN Exchange]] file format
