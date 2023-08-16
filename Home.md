@@ -7,13 +7,21 @@
 
 This **namespace dictionary** (https://s88.codes) is inspired by the original Siemens S88 definition. The vocabulary consolidates many flavors of today's XML-based batch standards (see examples in the transformation folder). It is designed to focus on labs, experiments, and semi-batch environments. As a reference for the original, we call it **S88-Next Generation (NG)**.
 
-It contains unit operations, batch information, and experiments and is a structured framework used in industrial automation and process control. We follow a hierarchical XML structure. Within this taxonomy, unit operations are identified, representing specific manufacturing processes. The namespace also includes both master and control information, first encompassing all the relevant data and parameters required to execute a batch successfully and second the collection of post-experiment data like time-series. 
+It contains unit operations, batch information, and experiments and is a structured framework like the original S88 used in industrial automation and process control. We also follow a hierarchical XML structure. Within this taxonomy, unit operations are identified, representing specific manufacturing processes. 
+
+### Master (Recipe) and Control (Time series) perspectives
+
+The namespace includes both information, first encompassing all the relevant data and parameters required to execute a batch successfully and second the collection of _post-experiment data_ like time series. 
 
 ## Design principles
 
-* Easy to read, de-normalized, i.e. _linear_ (no collections like `<reaction>` or `<hardware>` in other XML namespaces)
-* _Not designed to cover the full complexity of batch processing. It addresses the understanding of the processes and is designed with data science in mind._
-* Covers Chemistry, Formulation, manual work steps, and Bioprocessing 
+* Easy to read, de-normalized, i.e. _linear_ 
+* Lab worker perspective, not IT system perspective
+* Data science perspective, many Jupyter notebooks as examples
+* Avoids collections (like `<reaction>`, `<queue>` or `<hardware>` in other namespaces)
+* Small to medium scale, i.e. _Not designed to cover the full complexity of batch processing. It addresses the understanding of the processes and is designed with data science in mind._
+* Covers Chemistry, Formulation, manual work steps, and Bioprocessing
+* No compiler or GUI is needed 
 * (Not for DoE's, and PAR's, that is a different namespace)
 
 ## Taxonomy
