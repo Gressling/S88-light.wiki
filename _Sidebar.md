@@ -1,11 +1,3 @@
-# [[S88 Namespace|Home]]
-## [[Ontology]] (Concepts)
-* [[Heat transfer]]
-* [[Mass transfer]]
-* [[Operation]]
-* [[Event|https://github.com/Gressling/S88-NG/blob/main/events/README.md]]
-* [[Reaction]]
-
 ## [[Unit Operation|Unit Operations]]
 API:
 * [[Absorption]]
@@ -44,7 +36,7 @@ Formulation:
 * [[Fluid Bed Granulator]]
 * [[tmp]]
 
-## [[Operation]]
+## [1] [[Operation]]
 
 * [[EmptyOperation]]
 * [[GenericActor]]
@@ -53,11 +45,11 @@ Formulation:
 * [[EventRecorder]]
 * [[SingleSpectrum]]
 
-## [[Recipe, Sequence, Workflow]]
+## [2] [[Recipe, Sequence, Workflow]]
 
 * [[Sequence|Recipe, Sequence, Workflow]]
 
-## [[Events, TimeSeries, and Observations|Event]]
+## [3] [[Events, TimeSeries, and Observations|Event]]
 * [[Event]]
 
 Event Collections
@@ -65,7 +57,7 @@ Event Collections
 * [[Eventframes]]
 * [[TimeSeries]]
 
-## Declaration of Hardware
+## [4] Declaration of Hardware
 * [[Device]] (optional, of not declared is current device)
 
 ## Use cases
