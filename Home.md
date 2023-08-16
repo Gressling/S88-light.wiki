@@ -15,14 +15,24 @@ The namespace includes both information, first encompassing all the relevant dat
 
 ## Design principles
 
+It is:
+
 * Easy to read, de-normalized, i.e. _linear_ 
-* Lab worker perspective, not IT system perspective
-* Data science perspective, many Jupyter notebooks as examples
-* Avoids collections (like `<reaction>`, `<queue>` or `<hardware>` in other namespaces)
-* Small to medium scale, i.e. _Not designed to cover the full complexity of batch processing. It addresses the understanding of the processes and is designed with data science in mind._
+* Lab worker perspective
+* Data science perspective
+* many Jupyter notebooks as examples
+* Definitions are vendor agnostic
+* Small to medium scale
 * Covers Chemistry, Formulation, manual work steps, and Bioprocessing
-* No compiler or GUI is needed 
+
+It is not:
+
+* No reactor management system or console
+* Avoids collections (like `<reaction>`, `<queue>` or `<hardware>` in other namespaces)
+* No compiler or GUI needed 
+* not IT program or system perspective
 * (Not for DoE's, and PAR's, that is a different namespace)
+*  _Not designed to cover the full complexity of batch processing. It addresses the understanding of the processes and is designed with data science in mind._
 
 ## Taxonomy
 
