@@ -25,6 +25,7 @@ API:
 * [[Pulverization]]
 * [[Stirring]]
 
+// may be deprecated:
 * [[Reaction]]
 * [[Reduction]]
 * [[Oxidation]]
