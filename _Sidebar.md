@@ -35,7 +35,7 @@
 * [[Coating]]
 * [[Fluid Bed Granulator]]
 * [[tmp]]
-
+---
 # Building blocks
 
 ## [1] Operation
@@ -64,7 +64,7 @@ Event Collections
 
 ## [5] Declaration of Ingredients
 * [[Material]] 
-
+---
 # Use cases
 ## Examples
 
