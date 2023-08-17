@@ -1,4 +1,4 @@
-# S88-NG
+# S88-light
 
 ![GitHub commits since latest release (by SemVer including pre-releases)](https://img.shields.io/github/commits-since/Gressling/S88/3-alpha)
 ![GitHub contributors](https://img.shields.io/github/contributors/Gressling/S88)
