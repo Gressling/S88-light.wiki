@@ -2,6 +2,7 @@
 ![Wikipedia](https://img.shields.io/badge/Wikipedia----gray?style=flat&logo=wikipedia)
 ![IUPAC (Gold book)](https://img.shields.io/badge/IUPAC%20(Gold%20book)----gray?style=flat)
 ![DWSIM](https://img.shields.io/badge/DWSIM----gray?style=flat)
+![DWSIM](https://img.shields.io/badge/Modelica----gray?style=flat)
 
 ### Code: [S88/UnitOperations/AddOnce](https://github.com/Gressling/S88/tree/main/UnitOperations/AddOnce)
 ---
