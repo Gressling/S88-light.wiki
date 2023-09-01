@@ -16,6 +16,7 @@
 * [[Mixing]]
 * [[Pulverization]]
 * [[Stirring]]
+* [[Temperature]]
 
 ## Manual steps:
 * [[Cleaning]]
@@ -25,7 +26,6 @@
 * [[Weighing]]
 * [[Solvent]]
 * [[Washing]]
-* [[Temperature]]
 
 ## Analytics:
 * [[PAT]]
