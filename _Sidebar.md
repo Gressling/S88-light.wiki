@@ -20,6 +20,7 @@
 
 ## Manual steps:
 * [[Cleaning]]
+* [[GeneralCleaning]]
 * [[Setup]]
 * [[Disposing]]
 * [[Add Once]]
