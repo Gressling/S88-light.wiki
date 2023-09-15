@@ -16,7 +16,6 @@
 * [[Mixing]]
 * [[Pulverization]]
 * [[Stirring]] - 1.0
-* [[Temperature]]
 
 ## Manual steps:
 * [[Cleaning]]
