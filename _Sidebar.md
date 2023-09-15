@@ -14,7 +14,7 @@
 * [[Membrane Separation]]
 * [[Mixing]]
 * [[Pulverization]]
-* [[Stirring]]
+* [[Stirring]] - 1.0
 * [[Temperature]]
 
 ## Manual steps:
