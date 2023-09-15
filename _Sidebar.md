@@ -10,7 +10,7 @@
 * [[Fermentation]]
 * [[Filtration]]
 * [[Heat Exchanger]]
-* [[temperature Profile]] - 1.0
+* [[Temperature Profile]] - 1.0
 * [[Ion Exchange]]
 * [[Membrane Separation]]
 * [[Mixing]]
