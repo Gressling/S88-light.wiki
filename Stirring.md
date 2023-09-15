@@ -12,7 +12,7 @@ Stirring is a unit operation in chemistry that involves the mixing or agitation 
 
 It is important to note that the effectiveness of stirring can be influenced by various factors, such as the viscosity of the substance being stirred, the shape and size of the stirring device, and the speed of stirring.
 
-##Example
+## Example
 
 ~~~ xml
 <Stirring>
