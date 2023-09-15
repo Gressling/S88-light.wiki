@@ -22,7 +22,7 @@
 * [[GeneralCleaning]]
 * [[Setup]]
 * [[Disposing]]
-* [[Add Once]]
+* [[Add Once]] - 1.0
 * [[Weighing]]
 * [[Solvent]]
 * [[Washing]]
