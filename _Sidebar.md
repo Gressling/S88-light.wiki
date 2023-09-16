@@ -8,7 +8,7 @@
 * [[Evaporation]]
 * [[Extraction]]
 * [[Fermentation]]
-* [[Filtration]]
+* [[Filtration]] - 1.0
 * [[Heat Exchanger]]
 * [[Temperature Profile]] - 1.0
 * [[Ion Exchange]]
